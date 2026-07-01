@@ -123,7 +123,7 @@ public class ExtensionCustomLogic extends ExtensionAdapter {
         // Fallback handler for unknown/unsupported bot methods.
         // Intentionally does not process menu/form submissions.
         if (jsonObject != null) {
-            // No-op: keep minimal and safe.
+            // No-op
         }
     }
 
@@ -252,10 +252,10 @@ public class ExtensionCustomLogic extends ExtensionAdapter {
                 result += "\n- " + capitalize(description);
             }
             if (temp != null && temp.length() > 0) {
-                result += "\n- Temperature: " + temp + " °C";
+                result += "\n- Temperature: " + temp + " \u00b0C";
             }
             if (feelsLike != null && feelsLike.length() > 0) {
-                result += "\n- Feels like: " + feelsLike + " °C";
+                result += "\n- Feels like: " + feelsLike + " \u00b0C";
             }
             if (humidity != null && humidity.length() > 0) {
                 result += "\n- Humidity: " + humidity + "%";
