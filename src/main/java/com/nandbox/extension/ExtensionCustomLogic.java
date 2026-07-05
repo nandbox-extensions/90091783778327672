@@ -123,7 +123,7 @@ public class ExtensionCustomLogic extends ExtensionAdapter {
         // Fallback handler for unknown/unsupported bot methods.
         // Intentionally does not process menu/form submissions.
         if (jsonObject != null) {
-            // No-op
+            // No-op: keep minimal and safe.
         }
     }
 
@@ -150,10 +150,10 @@ public class ExtensionCustomLogic extends ExtensionAdapter {
     }
 
     private void sendHelp(String chatId, String userId, Integer chatSettings, String appId) {
-        String msg = "Weather Bot - Commands:\n" +
+        String msg = "SkyScanner - Commands:\n" +
                 "- /weather <city> : Get current weather\n" +
                 "- /help : Show this help\n\n" +
-                "You can also type a city name directly.";
+                "Tip: You can also type a city name directly.";
         sendText(chatId, userId, chatSettings, appId, msg);
     }
 
